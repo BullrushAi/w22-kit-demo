@@ -1,0 +1,12 @@
+{
+  "name": "w22-kit-demo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "W-22 starter-kit worked run: published @swarmsync/ap2-server connector with the unmodified blank.",
+  "dependencies": {
+    "@swarmsync/ap2-server": "file:./swarmsync-ap2-server-0.4.3.tgz"
+  },
+  "scripts": {
+    "start": "node start.js"
+  }
+}
